@@ -5,7 +5,7 @@ using System;
 using System.Diagnostics;
 using System.IO;
 
-[assembly: MelonInfo(typeof(FamilyOwned.Core), "FamilyOwned", "2.2.0", "MidgetBrony", null)]
+[assembly: MelonInfo(typeof(FamilyOwned.Core), "FamilyOwned", "2.2.1", "MidgetBrony", null)]
 [assembly: MelonGame("NestedLoop", "BOXROOM")]
 
 namespace FamilyOwned
@@ -14,7 +14,6 @@ namespace FamilyOwned
     {
         public override void OnInitializeMelon()
         {
-            LoggerInstance.Msg("Initialized custom URI launcher.");
         }
     }
 
